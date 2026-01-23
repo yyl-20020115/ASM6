@@ -1,7 +1,9 @@
 <Solution>
   <Configurations>
+    <Platform Name="Any CPU" />
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ASM6/ASM6.vcxproj" />
+  <Project Path="ASM6/ASM6.vcxproj" Id="ad01cd32-22f2-4575-aa00-32f6958423b2" />
+  <Project Path="SharpASM6/SharpASM6.csproj" Id="f3471f57-1563-4a96-aa50-9484407e8213" />
 </Solution>

@@ -366,7 +366,8 @@ int getvalue(char** str) {
 			ret = addr;//$ by itself is the PC			
 		}
 		else do {
-		hexi:		j = hexify(*s);
+		hexi:		
+			j = hexify(*s);
 			s++;
 			chars++;
 			ret = (ret << 4) | j;
@@ -377,7 +378,8 @@ int getvalue(char** str) {
 	else if (*s == '%') {	//binary----------------------
 		s++;
 		do {
-		bin:		j = *s;
+		bin:		
+			j = *s;
 			s++;
 			chars++;
 			j -= '0';
